@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this public proof using the versioned report below."
+title: 'Lengths and heights of every plateau in the generalized polygonal partition array'
+authors:
+  - family-names: "Chain.Ren"
+version: "1.0.0"
+date-released: '2026-11-27'
+license: MIT
+url: https://github.com/Asakitan/oeis-a195825/releases/tag/proof-v1.0.0
+repository-code: https://github.com/Asakitan/oeis-a195825
+preferred-citation:
+  type: report
+  title: 'Lengths and heights of every plateau in the generalized polygonal partition array'
+  authors:
+    - family-names: "Chain.Ren"
+  version: "1.0.0"
+  year: 2026
+  url: https://github.com/Asakitan/oeis-a195825/blob/proof-v1.0.0/PROOF.md
